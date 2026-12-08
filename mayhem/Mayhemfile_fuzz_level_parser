@@ -1,0 +1,9 @@
+project: savantenvs/OpenLara
+target: fuzz_level_parser
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_level_parser/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_level_parser
+    libfuzzer: true
+    timeout: 10

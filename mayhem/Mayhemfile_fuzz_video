@@ -1,0 +1,9 @@
+project: savantenvs/OpenLara
+target: fuzz_video
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_video/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_video
+    libfuzzer: true
+    timeout: 10
